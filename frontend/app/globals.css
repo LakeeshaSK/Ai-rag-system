@@ -1,0 +1,239 @@
+/* Base layout */
+.page-shell {
+  font-family: "Inter", system-ui, sans-serif;
+  background: #1ac4fd74;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  color: #1f2937;
+}
+
+/* Decorative orbs (subtle, professional) */
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.08;
+  filter: blur(80px);
+}
+.orb-left {
+  width: 220px;
+  height: 220px;
+  background: #2563eb;
+  top: 12%;
+  left: -90px;
+}
+.orb-right {
+  width: 280px;
+  height: 280px;
+  background: #10b981;
+  bottom: 12%;
+  right: -110px;
+}
+
+/* Hero section */
+.hero-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  max-width: 720px;
+  width: 100%;
+}
+.hero-copy h1 {
+  margin: 0.5rem 0;
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #111827;
+}
+.hero-copy p {
+  color: #4b5563;
+}
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: #2563eb;
+  font-weight: 600;
+}
+.pdf-button {
+  background-color: #00aaffdb;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+}
+
+.pdf-button:hover {
+  background-color: #2563eb;
+}
+
+/* Status panel */
+.status-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+.status-copy strong {
+  display: block;
+  font-size: 1rem;
+  color: #111827;
+}
+.status-copy p {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+.ghost-button {
+  background: transparent;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  color: #374151;
+  transition: all 0.2s ease;
+}
+.ghost-button:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+/* Chat card */
+.chat-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  max-width: 720px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.card-header h2 {
+  margin: 0.25rem 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #111827;
+}
+.card-label {
+  font-size: 0.75rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Starter prompts */
+.starter-row {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.starter-chip {
+  background: #f3f4f6;
+  border: none;
+  border-radius: 20px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: #374151;
+  transition: background 0.2s ease;
+}
+.starter-chip:hover {
+  background: #e0e7ff;
+  color: #2563eb;
+}
+
+/* Messages */
+.messages-panel {
+  flex: 1;
+  margin-bottom: 1rem;
+  overflow-y: auto;
+  max-height: 420px;
+}
+.message-bubble {
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+}
+.message-bubble.user {
+  background: #e0f2fe;
+  align-self: flex-end;
+}
+.message-bubble.assistant {
+  background: #f3f4f6;
+  align-self: flex-start;
+}
+.message-bubble.loading {
+  background: #fef3c7;
+}
+.message-bubble.error {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+.message-role {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+.page-reference {
+  font-size: 0.75rem;
+  color: #2563eb;
+  margin-top: 0.25rem;
+}
+
+/* Composer */
+.composer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.composer-input {
+  resize: none;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0.75rem;
+  font-size: 0.875rem;
+  color: #111827;
+  background: #f9fafb;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.composer-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px #c7d2fe;
+}
+.primary-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+.primary-button:hover {
+  background: #1d4ed8;
+}
+.primary-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Error text */
+.error-text {
+  color: #b91c1c;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
